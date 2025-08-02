@@ -1,0 +1,12 @@
+D:\Proyectos java\automoviles\src\main\java\com\consecionaria\automoviles\Automoviles.java
+D:\Proyectos java\automoviles\src\main\java\com\consecionaria\automoviles\igu\AltaAutomovil.java
+D:\Proyectos java\automoviles\src\main\java\com\consecionaria\automoviles\igu\ConsultaAutomovil.java
+D:\Proyectos java\automoviles\src\main\java\com\consecionaria\automoviles\igu\ModifAuto.java
+D:\Proyectos java\automoviles\src\main\java\com\consecionaria\automoviles\igu\Principal.java
+D:\Proyectos java\automoviles\src\main\java\com\consecionaria\automoviles\logica\Automovil.java
+D:\Proyectos java\automoviles\src\main\java\com\consecionaria\automoviles\logica\Controladora.java
+D:\Proyectos java\automoviles\src\main\java\com\consecionaria\automoviles\persistencia\AutomovilJpaController.java
+D:\Proyectos java\automoviles\src\main\java\com\consecionaria\automoviles\persistencia\ControladoraPersistencia.java
+D:\Proyectos java\automoviles\src\main\java\com\consecionaria\automoviles\persistencia\exceptions\IllegalOrphanException.java
+D:\Proyectos java\automoviles\src\main\java\com\consecionaria\automoviles\persistencia\exceptions\NonexistentEntityException.java
+D:\Proyectos java\automoviles\src\main\java\com\consecionaria\automoviles\persistencia\exceptions\PreexistingEntityException.java
